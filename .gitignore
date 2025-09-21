@@ -1,0 +1,39 @@
+# Local config (do not commit secrets)
+.env
+.env.*
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# ExifTool backup files
+*_original
+
+# VSCode
+.vscode/
+
+# Build output
+dist/
+build/
+
+# Lock files
+package-lock.json
+yarn.lock
+
+# Misc
+*.swp
+*.swo

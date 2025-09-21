@@ -1,0 +1,15 @@
+{
+  "name": "ha-photo-gps-tagger",
+  "version": "1.0.0",
+  "description": "A tool for adding GPS coordinates to media files based on location history from Home Assistant.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0",
+    "dotenv": "^16.6.1",
+    "exiftool-vendored": "^30.5.0",
+    "glob": "^11.0.3"
+  }
+}
